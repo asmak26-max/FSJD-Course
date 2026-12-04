@@ -1,3 +1,5 @@
+// OOP structure (classes, objects, constructor, encapsulation
+
 import java.util.Scanner;
 
 class Task {
