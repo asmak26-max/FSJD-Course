@@ -142,9 +142,11 @@ interface TaskRepository extends JpaRepository<Task, Integer> {
 
 /*
 1.
-SPACE in environment config for password causes connection error
+SPACE in environment config textfield for password + 
+SPACE after lines in application.properties  
+causes connection error
 
 2.
-The NULL in Database is because the JSON sent from Postman 
+The NULL in Database is because the JSON sent from Postman
 didn't include a key named exactly doneStatus AS IN INTELLIJ TekTrackJAVA FILE  .
 */
